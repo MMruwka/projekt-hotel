@@ -1,6 +1,9 @@
 # Foldery budowania CMake
+bin/
 build/
-out/
+logs/*.txt
+logs/*.log
+*.o
 
 # Ustawienia lokalne VS Code
 .vscode/
